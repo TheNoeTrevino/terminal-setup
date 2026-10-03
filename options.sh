@@ -5,6 +5,10 @@
 #   - fd builds the file lists; bat renders the previews
 # ---------------------------------------------------------------------------
 
+# completions
+fpath=(~/.zsh/completions $fpath)
+autoload -Uz compinit && compinit
+
 # claude code options
 export CLAUDE_CODE_NO_FLICKER=1
 
