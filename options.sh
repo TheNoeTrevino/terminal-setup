@@ -11,6 +11,7 @@ autoload -Uz compinit && compinit
 
 # claude code options
 export CLAUDE_CODE_NO_FLICKER=1
+export CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1
 
 export EDITOR='vim'
 export SUDO_EDITOR='vim'
