@@ -252,5 +252,6 @@ bindkey -M viins '^[[1;5C' forward-word  # Alt+Right (verify with cat -v)
 # picks up all changes.
 ialias reload='exec zsh'
 
+bruq() { (cd ~/projects/icris/bruno && bru run "$@" --env dev --sandbox developer); }
 # remove lag from going into vi mode in shell
 export KEYTIMEOUT=45
