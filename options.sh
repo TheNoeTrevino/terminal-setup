@@ -242,7 +242,7 @@ bindkey '^Z' _fg_widget
 bindkey -M viins '^[[1;5D' backward-word # Alt+Left
 bindkey -M viins '^[[1;5C' forward-word  # Alt+Right (verify with cat -v)
 
-ialias claude='claude --dangerously-skip-permissions'
+# ialias claude='claude --dangerously-skip-permissions'  # disabled: defaultMode "auto" in ~/.claude/settings.json
 
 # ---- Reload config ----
 # Use this instead of `source ~/.zshrc`. Re-sourcing re-runs compinit + re-binds
